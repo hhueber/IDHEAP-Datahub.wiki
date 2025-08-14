@@ -16,5 +16,5 @@ Actions :
   - Donner accès aux données.
   - Créer nouvelle branche main, archiver ancienne branche main.
   - Mettre en ligne CONTRIBUTING + configuration linter.
-- @ @ (deadline : 2025-08-20)
+- @Np93 @Karilla (deadline : 2025-08-20)
   - Réaliser première tâche
