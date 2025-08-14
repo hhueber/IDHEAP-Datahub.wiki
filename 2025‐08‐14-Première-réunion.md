@@ -5,6 +5,12 @@
   2. Script Python de traitement des données (e.g., `pandas`) pour conversion en base de données.
   3. Base de données PostgrsSQl pour stockage des données, en se basant sur https://github.com/hhueber/IDHEAP-Datahub/issues/6.
 
+Choix technologie :
+- PostgreSQL
+- FastAPI
+- React
+- Tailwind CSS
+
 Actions :
 - @hhueber (deadline : 2025-08-15)
   - Donner accès aux données.
