@@ -17,3 +17,38 @@ model_config = SettingsConfigDict(
         case_sensitive=True
     )
 ```
+
+également dans backend/app/services/auth_service.py
+ici
+```
+response.set_cookie(
+        key="access_token",
+        value=token,
+        httponly=True,
+        secure=False,  # True en prod (HTTPS)
+        samesite="lax",  # adapter au besoin
+        path="/",
+        max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES * 60,
+    )
+```
+
+modifier comme cela:
+```
+secure=True,
+```
+
+faire la meme modification ici: 
+```
+response.delete_cookie(
+        key="access_token",
+        httponly=True,
+        secure=False,  # doit MATCH avec ce qui es mis dans set_auth_cookie
+        samesite="lax",  # idem
+        path="/",
+    )
+```
+
+et en cas de besoin adapter en fonction du besoin (si Frontend et API sur des domaines différents mettre `"none"`) sinon laisser:
+```
+samesite="lax"
+```
