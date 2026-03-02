@@ -53,9 +53,10 @@ classDiagram
         QuestionCategory question_category
         Optional[string] label
         Optional[string] text_XX
-        List[Answer] answers
+        QuestionPerSurvey question
+        Optional[QuestionGlobal] question_global
     }
-    Option --> Answer
+    Option --> QuestionPerSurvey
     Option --> QuestionCategory
 
     class QuestionGlobal {
@@ -76,6 +77,8 @@ classDiagram
         Survey survey
         Optional[QuestionGlobal] question_global
         List[Answer] answers
+        List[Option] options
+
     }
     QuestionPerSurvey --> QuestionCategory
     QuestionPerSurvey --> Survey
