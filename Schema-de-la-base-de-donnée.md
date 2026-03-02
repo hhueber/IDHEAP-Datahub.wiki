@@ -1,5 +1,6 @@
 Schema de la base de donnée :
 
+```mermaid
 classDiagram
     class Survey {
         int uid
@@ -90,3 +91,4 @@ classDiagram
     }
     Answer --> QuestionPerSurvey
     Answer --> Commune
+```
